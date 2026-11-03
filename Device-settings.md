@@ -117,7 +117,7 @@ The board restarts after a restore. Backups from the original project and from 2
 ![The interface in dark mode](images/en/home-dark.png)
 
 - **Board, language and time**: **Hostname** (letters, digits and `-`, 31 characters max), **Time zone**, **Language** (English, Français, Deutsch, Español: the page reloads), **NTP Server** (`pool.ntp.org`).
-- **Discovery and updates**: **uPnP Broadcast (SSDP)**, needed for Home Assistant to find the board; **Updates**: checks once a day for a new version (pre-releases are never offered automatically).
+- **Discovery and updates**: **uPnP Broadcast (SSDP)**, needed for Home Assistant to find the board; **Updates**: checks once a day for a new version. A board on a stable release is only offered stable releases; from v4.2.0-beta.5, a board already running a pre-release is offered the newer pre-releases too.
 - **Appearance**: **Display mode** (auto, dark, light: remembered by this browser only) and **Color**: four tuned colours, the Home Assistant palette, or any colour; the interface adjusts the contrast so text stays readable.
 
 ### Position presets

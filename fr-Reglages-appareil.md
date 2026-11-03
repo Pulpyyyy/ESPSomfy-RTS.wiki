@@ -117,7 +117,7 @@ La carte redémarre après une restauration. Les sauvegardes du projet d'origine
 ![L'interface en mode sombre](images/fr/home-dark.png)
 
 - **Carte, langue et heure** : **Nom d'hôte** (lettres, chiffres et `-`, 31 caractères au plus), **Fuseau horaire**, **Langue** (English, Français, Deutsch, Español : la page se recharge), **Serveur NTP** (`pool.ntp.org`).
-- **Découverte et mises à jour** : **Diffusion uPnP (SSDP)**, nécessaire pour que Home Assistant trouve la carte ; **Mises à jour** : vérifie une fois par jour si une nouvelle version existe (les pré-versions ne sont jamais proposées automatiquement).
+- **Découverte et mises à jour** : **Diffusion uPnP (SSDP)**, nécessaire pour que Home Assistant trouve la carte ; **Mises à jour** : vérifie une fois par jour si une nouvelle version existe. Une carte en version stable ne se voit proposer que des versions stables ; à partir de la v4.2.0-beta.5, une carte qui tourne déjà sur une pré-version se voit aussi proposer les pré-versions plus récentes.
 - **Apparence** : **Mode d'affichage** (auto, sombre, clair : retenu par ce navigateur seulement) et **Couleur** : quatre couleurs travaillées, la palette de Home Assistant, ou n'importe quelle couleur (**Autre couleur**) ; l'interface ajuste le contraste pour que le texte reste lisible.
 
 ### Préréglages de position

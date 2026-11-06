@@ -81,7 +81,9 @@ Saving asks for a confirmation: if you forget the code, the only way back is a [
 
 ### GitHub update
 
-**Github Update** shows whether a newer version exists and installs it straight from GitHub: firmware first, then the interface files, then a restart. The list shows the last releases; pre-releases come last, with a warning. On a computer, a backup is downloaded automatically before the update starts.
+**Github Update** shows whether a newer version exists and installs it straight from GitHub. The list shows the last releases and opens on the one the board offers; pre-releases come last, with a warning. On a computer, a backup is downloaded automatically before the update starts.
+
+The board installs at boot: it restarts, downloads and installs the firmware then the interface files with everything else stopped, then restarts on the new version. Its interface cannot be reached for 1 to 3 minutes; the update window follows the steps and reloads the page at the end. If the installation fails three times in a row, the board comes back on its current version and the window says so.
 
 If a new firmware fails to start properly (it must run for 60 s within 3 starts), the board goes back to the previous version on its own.
 
@@ -117,7 +119,7 @@ The board restarts after a restore. Backups from the original project and from 2
 ![The interface in dark mode](images/en/home-dark.png)
 
 - **Board, language and time**: **Hostname** (letters, digits and `-`, 31 characters max), **Time zone**, **Language** (English, Français, Deutsch, Español: the page reloads), **NTP Server** (`pool.ntp.org`).
-- **Discovery and updates**: **uPnP Broadcast (SSDP)**, needed for Home Assistant to find the board; **Updates**: checks once a day for a new version. A board on a stable release is only offered stable releases; from v4.2.0-beta.5, a board already running a pre-release is offered the newer pre-releases too.
+- **Discovery and updates**: **uPnP Broadcast (SSDP)** makes the board appear in the network folder of Windows and in UPnP tools (Home Assistant also finds it over mDNS); **Updates**: checks once a day whether a new version exists (an hour after a failed check). A board on a stable release is only offered stable releases; from v4.2.0-beta.5, a board already running a pre-release is offered the newer pre-releases too.
 - **Appearance**: **Display mode** (auto, dark, light: remembered by this browser only) and **Color**: four tuned colours, the Home Assistant palette, or any colour; the interface adjusts the contrast so text stays readable.
 
 ### Position presets

@@ -12,11 +12,11 @@
 
 [ESPSomfy-RTS Enhanced](https://github.com/Pulpyyyy/ESPSomfy-RTS-enhanced) est l'intégration faite pour ce firmware. Installez-la depuis HACS (le bouton **Ouvrir dans HACS** de la page le fait en un clic, **Guide d'installation** détaille les étapes). Elle trouve la carte toute seule et se connecte avec votre code de sécurité.
 
-La découverte automatique repose sur l'annonce UPnP (SSDP), que l'on peut couper dans **Appareil › Préférences › Découverte et mises à jour**. La carte s'annonce sous `urn:schemas-pulpyyyy-org:device:Somfy:1`.
+Home Assistant trouve la carte tout seul : la carte s'annonce en UPnP (SSDP, sous `urn:schemas-pulpyyyy-org:device:Somfy:1`, que l'on peut couper dans **Appareil › Préférences › Découverte et mises à jour**) et en mDNS (le service `_espsomfy_rts._tcp`). Aucune des deux ne traverse les routeurs : si Home Assistant est sur un autre segment de réseau (VLAN), ajoutez la carte par son adresse IP.
 
 ### L'intégration officielle
 
-L'intégration d'origine ESPSomfy-RTS-HA fonctionne toujours avec ce firmware, mais ne reconnaît pas son annonce : ajoutez la carte par son adresse IP.
+L'intégration d'origine ESPSomfy-RTS-HA trouve aussi la carte et fonctionne avec elle ; Enhanced est celle faite pour ce firmware.
 
 ### Par MQTT
 

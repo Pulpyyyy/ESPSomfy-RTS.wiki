@@ -12,11 +12,11 @@
 
 [ESPSomfy-RTS Enhanced](https://github.com/Pulpyyyy/ESPSomfy-RTS-enhanced) is the integration made for this firmware. Install it from HACS (the **Open in HACS** button on the page does it in one click, **Installation guide** shows the steps). It finds the board on its own and connects with your security code.
 
-Automatic discovery relies on the UPnP (SSDP) announcement, which can be turned off in **Device › Preferences › Discovery and updates**. The board announces itself as `urn:schemas-pulpyyyy-org:device:Somfy:1`.
+Home Assistant finds the board on its own: the board announces itself over UPnP (SSDP, as `urn:schemas-pulpyyyy-org:device:Somfy:1`, which can be turned off in **Device › Preferences › Discovery and updates**) and over mDNS (the `_espsomfy_rts._tcp` service). Neither crosses routers: if Home Assistant sits on another network segment (VLAN), add the board by its IP address.
 
 ### The official integration
 
-The original ESPSomfy-RTS-HA integration still works with this firmware, but it does not recognise its announcement: add the board by its IP address.
+The original ESPSomfy-RTS-HA integration also finds the board and works with it; Enhanced is the one made for this firmware.
 
 ### Over MQTT
 

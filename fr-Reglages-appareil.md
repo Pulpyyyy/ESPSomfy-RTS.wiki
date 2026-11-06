@@ -81,7 +81,9 @@ L'enregistrement demande une confirmation : si vous oubliez le code, le seul ret
 
 ### Mise à jour GitHub
 
-**Github mise à jour** indique si une version plus récente existe et l'installe directement depuis GitHub : d'abord le firmware, puis les fichiers de l'interface, puis un redémarrage. La liste montre les dernières versions ; les pré-versions viennent en dernier, avec un avertissement. Sur un ordinateur, une sauvegarde est téléchargée automatiquement avant le début de la mise à jour.
+**Github mise à jour** indique si une version plus récente existe et l'installe directement depuis GitHub. La liste montre les dernières versions et s'ouvre sur celle que la carte propose ; les pré-versions viennent en dernier, avec un avertissement. Sur un ordinateur, une sauvegarde est téléchargée automatiquement avant le début de la mise à jour.
+
+La carte installe au démarrage : elle redémarre, télécharge et installe le firmware puis les fichiers de l'interface en ayant tout arrêté, puis redémarre sur la nouvelle version. Son interface est injoignable pendant 1 à 3 minutes ; la fenêtre de mise à jour suit les étapes et recharge la page à la fin. Si l'installation échoue trois fois de suite, la carte revient sur sa version actuelle et la fenêtre le signale.
 
 Si un nouveau firmware ne démarre pas correctement (il doit tourner 60 s en 3 démarrages au plus), la carte revient d'elle-même à la version précédente.
 
@@ -117,7 +119,7 @@ La carte redémarre après une restauration. Les sauvegardes du projet d'origine
 ![L'interface en mode sombre](images/fr/home-dark.png)
 
 - **Carte, langue et heure** : **Nom d'hôte** (lettres, chiffres et `-`, 31 caractères au plus), **Fuseau horaire**, **Langue** (English, Français, Deutsch, Español : la page se recharge), **Serveur NTP** (`pool.ntp.org`).
-- **Découverte et mises à jour** : **Diffusion uPnP (SSDP)**, nécessaire pour que Home Assistant trouve la carte ; **Mises à jour** : vérifie une fois par jour si une nouvelle version existe. Une carte en version stable ne se voit proposer que des versions stables ; à partir de la v4.2.0-beta.5, une carte qui tourne déjà sur une pré-version se voit aussi proposer les pré-versions plus récentes.
+- **Découverte et mises à jour** : **Diffusion uPnP (SSDP)** fait apparaître la carte dans le dossier Réseau de Windows et dans les outils UPnP (Home Assistant la trouve aussi par mDNS) ; **Mises à jour** : vérifie une fois par jour si une nouvelle version existe (une heure plus tard après un échec). Une carte en version stable ne se voit proposer que des versions stables ; à partir de la v4.2.0-beta.5, une carte qui tourne déjà sur une pré-version se voit aussi proposer les pré-versions plus récentes.
 - **Apparence** : **Mode d'affichage** (auto, sombre, clair : retenu par ce navigateur seulement) et **Couleur** : quatre couleurs travaillées, la palette de Home Assistant, ou n'importe quelle couleur (**Autre couleur**) ; l'interface ajuste le contraste pour que le texte reste lisible.
 
 ### Préréglages de position

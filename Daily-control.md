@@ -15,11 +15,19 @@ Everything you need to move your shades lives on one page: **Control › Home**.
 - **Groups**: one tile per group, shown above the rooms when you have groups.
 - **One section per room**, in the order of your rooms. Devices without a room come last, under **No room**.
 
-When a room holds two shades or more, its header offers **Open all** and **Close all**. These send one order per shade, blind or curtain of that room. Garage doors, gates and dry contacts are never moved by these buttons.
+When a room holds two shades or more, its header offers two buttons, ▲ **Open all** and ▼ **Close all** (their name shows on hover). They send one order per shade, blind or curtain of that room. While a shade of the room moves, a third button appears, ■ **Stop all**: it stops the moving shades, and only them. Garage doors, gates and dry contacts are never moved by these buttons.
 
 ## A device tile
 
-The big number is the **opening in percent**: 100 % is fully open, 0 % fully closed. For a tilt-only blind it is the tilt. Below it, the state: *Opening*, *Closing*, *towards 40 %*, *At My position*, *Partly open*, *Open*, *Closed*. Sun and wind badges appear when the device has a sun sensor.
+The big number is the **opening in percent**: 100 % is fully open, 0 % fully closed. For a tilt-only blind it is how open the slats are: 100 % flat, 0 % closed, as in Home Assistant. Below it, the state: *Opening*, *Closing*, *towards 40 %*, *At My position*, *Partly open*, *Open*, *Closed*. Sun and wind badges appear when the device has a sun sensor.
+
+The drawing follows the kind of device, with the closed share in slate grey: roller shutter, venetian blind (side guides, cords, and slats that look thicker as they close), awning (striped canvas and valance), garage door (windows and handle), curtain (folds), gate (leaves and posts). Even fully open, a device keeps a bit of its drawing, so it stays recognisable.
+
+On the drawing:
+
+- top left, **Sun auto** (sun sensor on or off) and **Light** when the device has them; they light up when the option is on;
+- top right, the **star** opens the position panel on the My tab;
+- bottom right, a venetian blind that is not fully up carries a chip with the profile of its slats and how open they are, for example "60 %".
 
 The buttons:
 
@@ -28,9 +36,10 @@ The buttons:
 | **Up** / **Down** | moves the shade | tilts the slats (shades with tilt only) |
 | **My** | goes to the My (favourite) position | opens the position panel on the My tab |
 | **Stop** | the My button becomes Stop while the shade or its slats move: it stops them | |
+| **■** (Stop) | three-button garage doors and gates: they have no My position, the middle button stops them; no star either, unless the board simulates My | |
 | **Trigger** | one-button devices (garage, gate, dry contact): sends their single command | |
 
-Under My, the tile shows the stored My position, or a dash when there is none. The **star** opens the position panel on the My tab directly.
+Under My, the tile shows the stored My position, or a dash when there is none.
 
 A hold is cancelled if you slide your finger away or scroll, so scrolling the page never moves a shade.
 
@@ -42,12 +51,26 @@ Tap the drawing of the shade on a tile to open it. It has two tabs.
 
 ![Position panel, Go to tab](images/en/pos-goto.png)
 
-<img src="images/en/pos-phone.png" width="320" alt="Position panel of a venetian blind on a phone, with its tilt slider">
+<img src="images/en/pos-phone.png" width="320" alt="Position panel of a venetian blind on a phone, with its Slats section">
 
 - **Drag** the shade apron to the position you want. The order leaves when you **release**, not while you drag.
 - The **preset chips** jump straight to a position: *Closed*, 25, 50, 75, *Open* by default, followed by **★ My**. You can change the presets in **Device › Preferences** (see [Device settings](Device-settings#position-presets)).
 - The **−5, −1, +1, +5** steps, under the note, nudge the target from where it is (the arrow keys do the same). Successive steps are grouped into a single order, sent 0.6 s after the last one.
-- Shades with tilt get a tilt slider (0 to 100) with ±1 buttons.
+
+### The slats
+
+Venetian blinds with tilting slats get a **Slats** section under the apron.
+
+![Slats section of the position panel](images/en/pos-tilt.png)
+
+- The figure is how open the slats are: 100 % flat, 0 % closed, as in Home Assistant.
+- The **Closed**, **50** and **Flat** shortcuts send a tilt straight away; **★** goes to the stored My tilt.
+- The bar runs from closed (left) to flat (right). The **−10, −5, +5, +10** steps nudge the tilt; as for the position, they are grouped into a single order. On a phone, the bar moves above the steps.
+- The drawing of the blind shows the chosen tilt at once, before the slats even move.
+
+There is no 1 % step: a full tilt takes one or two seconds, so 1 % would run the motor for a few milliseconds, too little to be seen.
+
+On the **My position** tab, the Slats section picks the tilt recorded with the position.
 
 ### My position
 

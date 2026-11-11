@@ -50,6 +50,14 @@ Remplacez `<PORT>` par votre port série (`COM5`, `/dev/ttyUSB0`...).
 3. Dans **Appareil › Réseau**, appuyez sur **Chercher un réseau Wi-Fi**, choisissez votre réseau, saisissez son mot de passe et enregistrez. La carte redémarre et rejoint votre réseau ; son propre réseau disparaît.
 4. Ouvrez l'interface sur **http://espsomfyrts.local**, ou à l'adresse que votre box lui a donnée.
 
+Tant qu'aucune pièce, aucun équipement ni aucun groupe n'existe, l'accueil affiche la page de bienvenue :
+
+![La page de bienvenue](images/fr/welcome.png)
+
+- **La langue d'abord** : Français, English, Deutsch ou Español, chacune écrite dans sa langue. Le choix s'applique tout de suite.
+- **Les étapes** : Réseau, Radio, puis Ajouter un équipement. Une étape faite est cochée ; la prochaine à faire est encadrée.
+- En bas, **Sécurité** et **Préférences**, à régler plus tard si besoin.
+
 Ensuite :
 
 1. **Appareil › Sécurité** : définissez un PIN ou un mot de passe. Une carte neuve démarre sans protection.

@@ -50,6 +50,14 @@ Replace `<PORT>` with your serial port (`COM5`, `/dev/ttyUSB0`...).
 3. In **Device › Network**, press **Scan Wi-Fi**, choose your network, enter its password and save. The board restarts and joins your network; its own network disappears.
 4. Open the interface at **http://espsomfyrts.local**, or at the address your router gave it.
 
+As long as no room, device or group exists, Home shows the welcome page:
+
+![The welcome page](images/en/welcome.png)
+
+- **Language first**: Français, English, Deutsch or Español, each written in its own language. The choice applies at once.
+- **The steps**: Network, Radio, then Add a device. A step that is done is ticked; the next one to do is outlined.
+- At the bottom, **Security** and **Preferences**, to set later if needed.
+
 Then:
 
 1. **Device › Security**: set a PIN or a password. A new board starts without protection.

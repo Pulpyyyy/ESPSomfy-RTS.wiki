@@ -43,7 +43,19 @@ Les boutons Monter, My et Descendre d'un groupe restent désactivés tant qu'il 
 
 ![La télécommande virtuelle](images/fr/virtual-remote.png)
 
-**Maison › Télécommandes › Télécommande virtuelle** envoie n'importe quelle commande RTS à un équipement ou à un groupe : Monter, Descendre, My, Stop, Bascule, Prog, Favori, les combinaisons My+Monter, My+Descendre et Monter+Descendre, le drapeau soleil, des trames de capteur soleil et vent, et les pas vers le haut ou le bas (1 à 127 pas par appui). Une touche maintenue se répète jusqu'au relâchement. Stop, Favori et les pas ne s'affichent que pour les équipements 80 bits.
+**Maison › Télécommandes › Télécommande virtuelle** est une télécommande dont les canaux sont vos équipements et vos groupes. L'écran sombre du haut affiche le canal : ‹ et › passent au précédent ou au suivant, et un appui sur le nom ouvre la liste complète (les groupes d'abord, puis les équipements pièce par pièce). La ligne sous le nom donne la pièce et la longueur en bits ; elle signale aussi un sens Monter/Descendre inversé.
+
+Les touches suivent l'équipement : Monter, My et Descendre pour les volets et les stores, Monter, Stop et Descendre pour un portail ou une porte de garage à 3 boutons, une seule touche Impulsion pour un portail, une porte ou un contact sec à bouton unique, Marche et Arrêt pour un contact sec à deux états. Pour un store vénitien, une ligne sous les touches indique l'effet des appuis courts et longs sur les lames. My part comme d'une vraie télécommande : c'est le moteur qui décide, même si la carte simule la position favorite.
+
+Une touche maintenue se répète jusqu'au relâchement ; la durée s'affiche sur la touche. Le témoin sous l'écran indique ce qui a été émis et à quelle heure, ou que la carte n'a pas répondu.
+
+**PROG** et les réglages du moteur (My+Monter, My+Descendre, Monter+Descendre, My+Monter+Descendre) ne partent qu'après un maintien d'une demi-seconde : un effleurement n'ouvre pas la mémoire d'un moteur. Le panneau de droite range le reste par thème, chaque partie n'apparaissant que si l'équipement la prend en charge :
+
+- **Pas à pas** : pas vers le haut ou vers le bas, 1 à 127 pas par appui (équipements 80 bits).
+- **Autres touches** : Stop, Favori ou Bascule quand l'équipement les a.
+- **Soleil et vent** : automatisme soleil activé ou désactivé, et trame du capteur Soleil-Vent.
+- **Appairage** : ce que fait PROG, avec un lien vers l'assistant d'appairage de l'équipement.
+- **Réglages du moteur** : les combinaisons de touches, avec un avertissement. Sur un groupe, elles modifient tous les membres à la fois.
 
 Chaque touche envoie une vraie commande radio. Servez-vous-en pour des essais et pour les fonctions du moteur qui n'ont pas de bouton ailleurs.
 

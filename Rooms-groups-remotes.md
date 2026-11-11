@@ -43,7 +43,19 @@ The group's Up, My and Down buttons stay disabled until the group has a member. 
 
 ![The virtual remote](images/en/virtual-remote.png)
 
-**Home › Remotes › Virtual Remote** sends any RTS command to a device or a group: Up, Down, My, Stop, Toggle, Prog, Favorite, the My+Up, My+Down and Up+Down combinations, the sun flag on or off, sun and wind sensor frames, and Step Up / Step Down (1 to 127 steps per press). Holding a key repeats it until you release it. Stop, Favorite and the steps are only shown for 80-bit devices.
+**Home › Remotes › Virtual Remote** is a remote whose channels are your devices and groups. The dark screen at the top shows the channel: ‹ and › go to the previous or next one, and a tap on the name opens the full list (groups first, then the devices room by room). The line below the name gives the room and the bit length; it also says when Up and Down are swapped.
+
+The keys match the device: Up, My and Down for shades and awnings, Up, Stop and Down for a 3-button gate or garage door, a single Impulse key for a one-button gate, garage door or dry contact, On and Off for a two-state dry contact. For a venetian blind, a line under the keys says how short and long presses act on the slats. My is sent as a real remote sends it: the motor decides, even if the board simulates the favorite.
+
+Holding a key repeats it until you release it; the key shows how long it was held. The indicator under the screen tells what was sent and when, or that the board did not answer.
+
+**PROG** and the motor settings (My+Up, My+Down, Up+Down, My+Up+Down) only leave after a hold of half a second, so a brush does not open a motor's memory. The panel on the right groups the rest by topic, each shown only when the device supports it:
+
+- **Steps**: Step Up and Step Down, 1 to 127 steps per press (80-bit devices).
+- **Other keys**: Stop, Favorite or Toggle when the device has them.
+- **Sun and wind**: sun automation on or off, and a frame of the Sun-Wind sensor.
+- **Pairing**: what PROG does, with a link to the pairing wizard of the device.
+- **Motor settings**: the key combinations, with a warning. On a group they change every member at once.
 
 Every key sends a real radio command. Use it for tests and for motor functions that have no button elsewhere.
 

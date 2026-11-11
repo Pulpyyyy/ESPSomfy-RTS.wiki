@@ -3,7 +3,7 @@
 **English**
 - [Getting started](Getting-started)
 - [Daily control](Daily-control)
-- [Shades](Shades)
+- [Devices](Shades)
 - [Rooms, groups and remotes](Rooms-groups-remotes)
 - [Integrations](Integrations)
 - [Device settings](Device-settings)
@@ -12,7 +12,7 @@
 **Français**
 - [Mise en route](fr-Mise-en-route)
 - [Pilotage au quotidien](fr-Pilotage)
-- [Volets et stores](fr-Volets)
+- [Équipements](fr-Volets)
 - [Pièces, groupes et télécommandes](fr-Pieces-groupes-telecommandes)
 - [Intégrations](fr-Integrations)
 - [Réglages de l'appareil](fr-Reglages-appareil)

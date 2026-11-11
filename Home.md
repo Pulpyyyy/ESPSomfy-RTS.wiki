@@ -8,7 +8,7 @@ An ESP32 and a CC1101 radio module that control your Somfy RTS shades, blinds, a
 |---|---|
 | [Getting started](Getting-started) | [Mise en route](fr-Mise-en-route) |
 | [Daily control](Daily-control) | [Pilotage au quotidien](fr-Pilotage) |
-| [Shades](Shades) | [Volets et stores](fr-Volets) |
+| [Devices](Shades) | [Équipements](fr-Volets) |
 | [Rooms, groups and remotes](Rooms-groups-remotes) | [Pièces, groupes et télécommandes](fr-Pieces-groupes-telecommandes) |
 | [Integrations: Home Assistant, MQTT, API](Integrations) | [Intégrations : Home Assistant, MQTT, API](fr-Integrations) |
 | [Device settings](Device-settings) | [Réglages de l'appareil](fr-Reglages-appareil) |
@@ -21,7 +21,7 @@ Moving from version 2.x / Migrer depuis la 2.x : [MIGRATION.md](https://github.c
 | Section | Pages |
 |---|---|
 | **Control / Pilotage** | Home / Accueil |
-| **Home / Maison** | Shades and blinds, Rooms and groups, Remotes / Volets et stores, Pièces et groupes, Télécommandes |
+| **Home / Maison** | Devices, Rooms and groups, Remotes / Équipements, Pièces et groupes, Télécommandes |
 | **Integrations / Intégrations** | Home Assistant and MQTT / Home Assistant et MQTT |
 | **Device / Appareil** | Network, Radio, Security, Updates and backup, Preferences / Réseau, Radio, Sécurité, Mises à jour et sauvegarde, Préférences |
 | **Diagnostics / Diagnostic** | Radio, Logs, Board / Radio, Journaux, Carte |

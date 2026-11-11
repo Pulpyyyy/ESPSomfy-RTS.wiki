@@ -6,7 +6,7 @@
 
 ![The rooms list](images/en/rooms.png)
 
-**Home › Rooms and groups › Rooms**. A room only sorts the display: Home shows one section per room, in the order of this list (drag to reorder). Up to **14 rooms**, names of 1 to 20 characters.
+**Home › Rooms and groups › Rooms**. A room only sorts the display: Home shows one section per room, in the order of this list, and its filter chips follow the same order. Drag a room by its handle, or tap the handle for **Move up** / **Move down**. Each row gives the number of devices in the room. Up to **14 rooms**, names of 1 to 20 characters.
 
 Deleting a room does not delete its devices: they go back to *No room*.
 
@@ -33,6 +33,10 @@ Press **Link a Device**. The wizard has four steps:
 
 Removing a device from a group (✕ on a member) follows the same idea in three steps: open the memory, **Unpair from Group**, confirm.
 
+In the list and on Home, a group shows its **make-up** ("4 shutters, 1 gate") and a stacked thumbnail: the drawing of its types, the back card carrying the next types when there are more than two, dashes for an empty group. When adding a device mixes shutters with a gate or a garage door, the wizard warns that one press would move both; you can go on knowingly. A group's buttons stay off, in its record and on Home, while it has no member; a group with members cannot be deleted, and the interface offers to open it.
+
+![The warning for a group mixing shutters and a gate](images/en/group-mix-warn.png)
+
 The group's Up, My and Down buttons stay disabled until the group has a member. A group that still has members cannot be deleted: remove them first.
 
 ## Virtual remote
@@ -52,6 +56,8 @@ Every key sends a real radio command. Use it for tests and for motor functions t
 Only use it when the board hears the remote but the motor does not. A repeater adds radio traffic, so never make two boards repeat the same remote.
 
 1. Press **Search Remote**.
-2. Press a button on the remote. The first frame heard adds its address.
+2. Press a button on the remote. The window shows the remote it heard (and the device it is linked to, if known): **Repeat** adds it, **Ignore** keeps listening.
+
+The list names, when it knows them, the devices those remotes drive.
 
 Up to **7 remotes**. Remove one with ✕.

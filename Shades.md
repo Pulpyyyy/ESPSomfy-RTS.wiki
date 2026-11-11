@@ -1,12 +1,14 @@
 *[Version française](fr-Volets)*
 
-# Shades
+# Devices
 
-**Home › Shades and blinds** lists all your devices: shades, blinds, awnings, curtains, garage doors, gates and dry contacts. Drag a row by its handle (or use the arrow keys on the handle) to change the order. Up to **30 devices**.
+**Home › Devices** lists all your devices: shades, blinds, awnings, curtains, garage doors, gates and dry contacts. Up to **30 devices**.
+
+The list is sorted like Home: one section per room, in room order, then *No room*. Each row shows the drawing of its type and its radio address. The order only matters within a room: only rooms with several devices have a handle. Drag a row by its handle, or tap the handle for **Move up** / **Move down** (keyboard: up and down arrows on the handle). The order of the rooms is set in [Rooms and groups](Rooms-groups-remotes#rooms).
 
 ## Adding a device
 
-![The Shades and blinds list](images/en/shades-list.png)
+![The device list](images/en/shades-list.png)
 
 1. Press **Add Device**. The sheet opens on a new device with a unique remote address already chosen.
 2. Fill in the **General** tab (name, room, type) and press **Create**.
@@ -75,7 +77,7 @@ Link the remotes and sensors that already drive this motor, so the board follows
 1. Press **Link Remote**.
 2. Press any button on the remote.
 
-The first frame heard is recorded (address and rolling code) and the window closes. Linking only listens: nothing is sent to the motor and the remote stays paired as before. Remove a link with ✕.
+The window shows the remote it heard, and the device it is already linked to, if any: **Link** records it (address and rolling code), **Ignore** keeps listening (useful if it was a neighbour's). Linking only listens: nothing is sent to the motor and the remote stays paired as before. Remove a link with ✕.
 
 ### Advanced
 
@@ -83,7 +85,7 @@ The first frame heard is recorded (address and rolling code) and the window clos
 
 - **Protocol**: RTS, RTW, RTV, or two wired modes, *IO-Relay* and *IO-Remote* (see [Wired motors](#wired-motors-relays)).
 - **Bits**: 56 or 80, depending on the motor.
-- **Remote ID**: the address this device uses to talk to the motor (1 to 16 777 215, unique).
+- **Remote ID**: the address this device uses to talk to the motor (1 to 16 777 215, unique). On a device already paired, changing the ID, the protocol or the bits asks for confirmation: the motor only knows the identity it was paired with and would no longer obey. Unpair first, change, then pair again.
 - **Unpair**: see below.
 - **Command repeats** (0 to 20, default 2): each repeat sends the order again, which gives the motor another chance to hear it. At 0 the order leaves once, with no catching up. A repeat adds about 0.1 s of transmission. **Keep at least 2**: with 0, shades miss orders, especially when several are sent at once.
 - **Set Rolling Code**: edits the rolling code. The motor expects the codes of a remote to follow each other: on a device that is already paired, changing it can make the motor stop answering. When in doubt, leave it alone and pair the device again instead.
@@ -100,11 +102,11 @@ A device that is not paired yet opens on a card that says so, at the top of the 
 
 1. **Prepare the motor**: on a remote already paired with this motor, hold **Prog** until the shade jogs (short up and down move). The motor is now listening for two minutes.
 2. **Send the pairing signal**: press **Prog** in the wizard (hold it if needed). The shade jogs again when it accepts the device.
-3. **Confirm**: press **Pairing successful** if you saw the jog. This only records the state in the board; nothing is sent.
+3. **Check**: did the motor jog? **It moved: paired** records the state in the board (nothing is sent); **It did not move** goes back one step to try again. At step 2, **Next** only turns on once **Prog** has been sent.
 
-Garage doors follow the same steps with texts adapted to them. **Unpair** works the same way, in reverse. Once you know the procedure, the **Expert Mode** switch at the top of the wizard skips the explanations and puts the **Prog** and confirmation buttons on a single page; the browser remembers the choice.
+Garage doors follow the same steps with texts adapted to them. **Unpair** works the same way, in reverse. Once you know the procedure, the **Expert** switch at the top of the wizard skips the explanations and puts the **Prog** and confirmation buttons on a single page; the browser remembers the choice.
 
-Before deleting a device, unpair it and remove it from its groups: otherwise its address stays in the motor's memory. The interface refuses to delete a device that still belongs to a group.
+Before deleting a device, unpair it and remove it from its groups: otherwise its address stays in the motor's memory. If the device still belongs to a group, the interface names the group and offers to open it. If it is still paired, it offers **Unpair first** (or **Delete anyway**).
 
 ## Wired motors (relays)
 

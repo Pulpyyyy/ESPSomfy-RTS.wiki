@@ -53,9 +53,9 @@ Touchez le dessin du volet sur une tuile pour l'ouvrir. Il a deux onglets.
 
 <img src="images/fr/pos-phone.png" width="320" alt="Panneau de position d'un store vénitien sur un téléphone, avec sa section Lames">
 
-- **Faites glisser** le tablier jusqu'à la position voulue. L'ordre part au **relâchement**, pas pendant le glissé.
+- **Faites glisser** la poignée bleue du tablier jusqu'à la position voulue, ou **touchez** le dessin là où doit arriver le bas du volet. L'ordre part au **relâchement**, pas pendant le glissé. Sur un téléphone, un glissé ailleurs que sur la poignée fait défiler le panneau, sans bouger le volet.
 - Les **puces de préréglage** envoient directement une position : *Fermé*, 25, 50, 75, *Ouvert* par défaut, suivies de **★ My**. Vous pouvez changer ces préréglages dans **Appareil › Préférences** (voir [Réglages de l'appareil](fr-Reglages-appareil#préréglages-de-position)).
-- Les pas **−5, −1, +1, +5**, sous la note, décalent la cible depuis sa valeur actuelle (les flèches du clavier font de même). Les pas successifs sont regroupés en un seul ordre, envoyé 0,6 s après le dernier.
+- Les pas **−10, −5, +5, +10**, sous la note, décalent la cible depuis sa valeur actuelle (au clavier, les flèches avancent de 1). Les pas successifs sont regroupés en un seul ordre, envoyé 0,6 s après le dernier.
 
 ### Les lames
 
@@ -92,5 +92,5 @@ Une tuile de groupe affiche son nom, sa pièce et son nombre d'équipements, ave
 ## Bon à savoir
 
 - Chaque bouton de cette page envoie une commande radio. Si un volet ne réagit pas, voir [Dépannage](fr-Diagnostic-depannage#un-volet-ne-réagit-pas-toujours).
-- Les positions sont calculées à partir des temps de course : pour des pourcentages justes, calibrez chaque volet une fois (voir [Volets et stores](fr-Volets#course-et-calibrage)).
-- Vos télécommandes physiques continuent de fonctionner. Liez-les à leur volet pour que la position affichée suive quand quelqu'un s'en sert (voir [Volets et stores](fr-Volets#télécommandes-liées)).
+- Les positions sont calculées à partir des temps de course : pour des pourcentages justes, calibrez chaque volet une fois (voir [Équipements](fr-Volets#course-et-calibrage)).
+- Vos télécommandes physiques continuent de fonctionner. Liez-les à leur volet pour que la position affichée suive quand quelqu'un s'en sert (voir [Équipements](fr-Volets#télécommandes-liées)).

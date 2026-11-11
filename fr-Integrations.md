@@ -26,7 +26,7 @@ Vous pouvez aussi vous passer d'intégration et utiliser la découverte MQTT de 
 
 | Champ | Défaut | Remarques |
 |---|---|---|
-| **Activer le client MQTT** | désactivé | active le client |
+| **Activer le client MQTT** | désactivé | active le client ; sous l'interrupteur, une ligne dit si la carte est connectée au broker (lue à l'ouverture de la page et quelques secondes après un enregistrement) |
 | Protocole | MQTT | **MQTTS** pour le TLS (port 8883). Le certificat du broker doit être signé par une autorité publique : il n'y a pas de mode « non sécurisé » |
 | Hôte, Port | 1883 | le port suit le protocole tant qu'il vaut 1883 ou 8883 |
 | **Nom d'Utilisateur**, **Mot de passe** | vides | le mot de passe n'est plus jamais affiché une fois enregistré ; laissez le champ vide pour le garder |

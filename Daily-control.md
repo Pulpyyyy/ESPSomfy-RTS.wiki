@@ -53,9 +53,9 @@ Tap the drawing of the shade on a tile to open it. It has two tabs.
 
 <img src="images/en/pos-phone.png" width="320" alt="Position panel of a venetian blind on a phone, with its Slats section">
 
-- **Drag** the shade apron to the position you want. The order leaves when you **release**, not while you drag.
+- **Drag** the blue grip of the apron to the position you want, or **tap** the drawing where the bottom of the shade should go. The order leaves when you **release**, not while you drag. On a phone, a swipe anywhere but on the grip scrolls the panel without moving the shade.
 - The **preset chips** jump straight to a position: *Closed*, 25, 50, 75, *Open* by default, followed by **★ My**. You can change the presets in **Device › Preferences** (see [Device settings](Device-settings#position-presets)).
-- The **−5, −1, +1, +5** steps, under the note, nudge the target from where it is (the arrow keys do the same). Successive steps are grouped into a single order, sent 0.6 s after the last one.
+- The **−10, −5, +5, +10** steps, under the note, nudge the target from where it is (on a keyboard, the arrows move by 1). Successive steps are grouped into a single order, sent 0.6 s after the last one.
 
 ### The slats
 
@@ -92,5 +92,5 @@ A group tile shows the group name, its room and how many devices it contains, wi
 ## Good to know
 
 - Every button on this page sends a radio command. If a shade does not react, see [Troubleshooting](Diagnostics-and-troubleshooting#a-shade-does-not-always-react).
-- Positions are computed from travel times: for accurate percentages, calibrate each shade once (see [Shades](Shades#travel-and-calibration)).
-- Your physical remotes keep working. Link them to their shade so the displayed position follows when someone uses them (see [Shades](Shades#linked-remotes)).
+- Positions are computed from travel times: for accurate percentages, calibrate each shade once (see [Devices](Shades#travel-and-calibration)).
+- Your physical remotes keep working. Link them to their shade so the displayed position follows when someone uses them (see [Devices](Shades#linked-remotes)).

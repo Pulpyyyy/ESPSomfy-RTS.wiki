@@ -26,7 +26,7 @@ You can also skip the integrations and use Home Assistant's MQTT discovery (see 
 
 | Field | Default | Notes |
 |---|---|---|
-| **MQTT Connection** | off | turns the client on |
+| **MQTT Connection** | off | turns the client on; under the switch, a line says whether the board is connected to the broker (read when the page opens and a few seconds after saving) |
 | Protocol | MQTT | **MQTTS** for TLS (port 8883). The broker certificate must be signed by a public authority: there is no "insecure" mode |
 | Host, Port | 1883 | the port follows the protocol while it is at 1883 or 8883 |
 | **Username**, **Password** | empty | the password is never shown again once saved; leave it empty to keep it |

@@ -1,14 +1,16 @@
 *[English version](Shades)*
 
-# Volets et stores
+# Équipements
 
-**Maison › Volets et stores** liste tous vos équipements : volets, stores, bannes, rideaux, portes de garage, portails et contacts secs. Faites glisser une ligne par sa poignée (ou utilisez les flèches du clavier sur la poignée) pour changer l'ordre. Jusqu'à **30 équipements**.
+**Maison › Équipements** liste tous vos équipements : volets, stores, bannes, rideaux, portes de garage, portails et contacts secs. Jusqu'à **30 équipements**.
+
+La liste est rangée comme l'accueil : une section par pièce, dans l'ordre des pièces, puis *Sans pièce*. Chaque ligne montre le dessin de son type et son adresse radio. L'ordre ne compte qu'à l'intérieur d'une pièce : seules les pièces à plusieurs équipements ont une poignée. Faites glisser une ligne par sa poignée, ou touchez la poignée pour **Placer avant** / **Placer après** (au clavier : flèches haut et bas sur la poignée). L'ordre des pièces se règle dans [Pièces et groupes](fr-Pieces-groupes-telecommandes#pièces).
 
 ## Ajouter un équipement
 
-![La liste Volets et stores](images/fr/shades-list.png)
+![La liste des équipements](images/fr/shades-list.png)
 
-1. Appuyez sur **Ajouter équipement**. La fiche s'ouvre sur un nouvel équipement, avec une adresse radio unique déjà choisie.
+1. Appuyez sur **Ajouter un équipement**. La fiche s'ouvre sur un nouvel équipement, avec une adresse radio unique déjà choisie.
 2. Remplissez l'onglet **Général** (nom, pièce, type) et appuyez sur **Créer**.
 3. Appairez-le avec le moteur (voir [Appairer un moteur](#appairer-un-moteur)).
 4. Calibrez ses temps de course (voir [Course et calibrage](#course-et-calibrage)).
@@ -75,7 +77,7 @@ Liez les télécommandes et capteurs qui pilotent déjà ce moteur, pour que la 
 1. Appuyez sur **Lier une télécommande**.
 2. Appuyez sur n'importe quel bouton de la télécommande.
 
-La première trame entendue est enregistrée (adresse et code tournant) et la fenêtre se ferme. La liaison ne fait qu'écouter : rien n'est envoyé au moteur et la télécommande reste appairée comme avant. Retirez une liaison avec ✕.
+La fenêtre affiche la télécommande entendue, et le nom de l'équipement auquel elle est déjà liée s'il y en a un : **Lier** l'enregistre (adresse et code tournant), **Ignorer** continue d'écouter (utile si c'est celle d'un voisin). La liaison ne fait qu'écouter : rien n'est envoyé au moteur et la télécommande reste appairée comme avant. Retirez une liaison avec ✕.
 
 ### Avancé
 
@@ -83,7 +85,7 @@ La première trame entendue est enregistrée (adresse et code tournant) et la fe
 
 - **Protocole** : RTS, RTW, RTV, ou deux modes filaires, *IO-Relay* et *IO-Remote* (voir [Moteurs filaires](#moteurs-filaires-relais)).
 - **Bit** : 56 ou 80, selon le moteur.
-- **ID de télécommande** : l'adresse avec laquelle cet équipement parle au moteur (1 à 16 777 215, unique).
+- **ID de télécommande** : l'adresse avec laquelle cet équipement parle au moteur (1 à 16 777 215, unique). Sur un équipement déjà appairé, changer l'ID, le protocole ou le bit demande confirmation : le moteur ne connaît que l'identité avec laquelle il a été appairé, il n'obéirait plus. Désappairez d'abord, changez, puis appairez de nouveau.
 - **Désappairer** : voir plus bas.
 - **Répétitions de l'ordre** (0 à 20, 2 par défaut) : chaque répétition renvoie l'ordre, ce qui donne au moteur une chance de plus de l'entendre. À 0, l'ordre part une seule fois, sans rattrapage. Une répétition n'allonge l'émission que d'environ 0,1 s. **Gardez-en au moins 2** : à 0, des volets ratent des ordres, surtout quand plusieurs partent en même temps.
 - **Définir le code** : modifie le code tournant. Le moteur attend des codes qui se suivent : sur un équipement déjà appairé, le changer peut rendre le moteur sourd à cet équipement. Dans le doute, n'y touchez pas et refaites plutôt l'appairage.
@@ -100,11 +102,11 @@ Un équipement pas encore appairé s'ouvre sur une carte qui le signale, en haut
 
 1. **Préparation du moteur** : sur une télécommande déjà appairée à ce moteur, maintenez **Prog** jusqu'à ce que le volet fasse un va-et-vient. Le moteur écoute alors pendant deux minutes.
 2. **Envoi du signal d'appairage** : appuyez sur **Prog** dans l'assistant (maintenez si besoin). Le volet refait un va-et-vient quand il accepte l'équipement.
-3. **Confirmation du succès** : appuyez sur **Appairage réussi** si vous avez vu le va-et-vient. Cela ne fait qu'enregistrer l'état dans la carte ; rien n'est émis.
+3. **Vérification** : le moteur a-t-il fait un va-et-vient ? **Il a bougé : appairage réussi** enregistre l'état dans la carte (rien n'est émis) ; **Il n'a pas bougé** ramène à l'étape précédente pour réessayer. À l'étape 2, **Suivant** ne s'active qu'une fois **Prog** envoyé.
 
-Les portes de garage suivent les mêmes étapes, avec des textes adaptés. **Désappairer** fonctionne de la même façon, à l'envers. Une fois la procédure connue, l'interrupteur **Mode expert** en haut de l'assistant saute les explications et réunit les boutons **Prog** et de confirmation sur une seule page ; le navigateur retient ce choix.
+Les portes de garage suivent les mêmes étapes, avec des textes adaptés. **Désappairer** fonctionne de la même façon, à l'envers. Une fois la procédure connue, l'interrupteur **Expert** en haut de l'assistant saute les explications et réunit les boutons **Prog** et de confirmation sur une seule page ; le navigateur retient ce choix.
 
-Avant de supprimer un équipement, désappairez-le et retirez-le de ses groupes : sinon son adresse reste dans la mémoire du moteur. L'interface refuse de supprimer un équipement qui appartient encore à un groupe.
+Avant de supprimer un équipement, désappairez-le et retirez-le de ses groupes : sinon son adresse reste dans la mémoire du moteur. Si l'équipement appartient encore à un groupe, l'interface nomme ce groupe et propose de l'ouvrir. S'il est encore appairé, elle propose **Désappairer d'abord** (ou **Supprimer quand même**).
 
 ## Moteurs filaires (relais)
 

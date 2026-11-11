@@ -17,7 +17,7 @@ La section **Appareil** regroupe les réglages propres à la carte : **Réseau**
 - **Activer l'itinérance** : quand plusieurs bornes partagent le même nom, la carte passe sur une borne plus forte d'au moins 15 dB (vérifié toutes les 30 s, au plus un changement toutes les 10 min).
 - **Ethernet** : pour les cartes filaires. Choisissez le **Type de carte** (WT32-ETH01, EST-PoE-32, ESP32-EVB, ESP32-POE, T-Internet POE, wESP32) ou réglez le PHY à la main. **Secours Wi-Fi** garde le Wi-Fi en réserve quand le câble est coupé. Enregistrer en mode Ethernet demande une confirmation : de mauvais réglages Ethernet peuvent rendre la carte injoignable.
 
-Changer le type de connexion, les réglages Ethernet ou le réseau Wi-Fi redémarre la carte. Elle répond ensuite sur `http://espsomfyrts.local` (ou votre nom d'hôte) ou à l'adresse donnée par votre box.
+Changer le type de connexion, les réglages Ethernet ou le réseau Wi-Fi redémarre la carte : l'interface le dit avant d'enregistrer, et rappelle qu'en cas d'échec la carte ouvre son réseau ESPSomfyRTS (192.168.4.1). Elle répond ensuite sur `http://espsomfyrts.local` (ou votre nom d'hôte) ou à l'adresse donnée par votre box.
 
 ### Adresse IP
 
@@ -42,8 +42,9 @@ Il s'ouvre au premier démarrage, quand aucun réseau Wi-Fi n'est configuré, qu
 - Interrupteur **Radio** : allume l'émetteur-récepteur. S'il ne démarre pas, le menu Radio affiche une pastille *désactivé*.
 - **Protocole** et **Bit** : les valeurs par défaut des nouveaux équipements (RTS, 56 bits).
 - **Assignation GPIO** : choisissez votre carte, ses broches sont réglées pour vous. La liste dépend de la puce (ESP32, S2, S3, C3). Pour tout autre câblage, choisissez **Définir manuellement (utilisateur avancé)**, saisissez les six broches et confirmez que vous comprenez le risque (de mauvaises broches peuvent faire planter la carte au démarrage).
-- **Fréquence de base** (433,42 MHz pour Somfy RTS), **Largeur bande RX**, **Déviation de fréquence**, **Puissance d'émission (TX)** (jusqu'à 12 dBm, 10 par défaut). Les réglages enregistrés s'appliquent tout de suite, sans redémarrage.
-- **Scanner** cherche la fréquence d'une télécommande : lancez-le, puis appuyez plusieurs fois sur un bouton de la télécommande. Le graphique montre le signal en direct ; à la fin, **Définir la fréquence** recopie le résultat dans le curseur (enregistrez pour le garder).
+- **Fréquence de base** (433,42 MHz pour Somfy RTS ; le bouton **433,42 MHz** y revient d'un geste), **Largeur bande RX**, **Déviation de fréquence**, **Puissance d'émission (TX)** (jusqu'à 12 dBm, 10 par défaut). Les réglages enregistrés s'appliquent tout de suite, sans redémarrage.
+- En bas de page, **Trames reçues** compte les trames entendues et **Dernier signal** donne la force de la dernière.
+- **Rechercher la fréquence** cherche la fréquence d'une télécommande : lancez-le, puis appuyez plusieurs fois sur un bouton de la télécommande. Le graphique montre le signal en direct ; à la fin, **Définir la fréquence** recopie le résultat dans le curseur (enregistrez pour le garder).
 
 | Carte | SCK | CSN | MOSI | MISO | TX (GDO0) | RX (GDO2) |
 |---|---|---|---|---|---|---|
@@ -91,7 +92,7 @@ Si un nouveau firmware ne démarre pas correctement (il doit tourner 60 s en 3 d
 
 ### Mise à jour manuelle
 
-**Mise à jour du firmware** et **Mise à jour LittleFS** envoient des fichiers téléchargés sur la [page des versions](https://github.com/Pulpyyyy/ESPSomfy-RTS/releases) : `SomfyController.ino.<carte>.bin` pour le firmware, `SomfyController.littlefs.bin` pour l'interface. La carte vérifie le contenu du fichier (pas son nom) et sa taille avant d'écrire quoi que ce soit. **Vider le cache** recharge l'interface après une mise à jour.
+**Mise à jour du firmware** et **Mise à jour de l'interface (LittleFS)** envoient des fichiers téléchargés sur la [page des versions](https://github.com/Pulpyyyy/ESPSomfy-RTS/releases) : `SomfyController.ino.<carte>.bin` pour le firmware, `SomfyController.littlefs.bin` pour l'interface. La carte vérifie le contenu du fichier (pas son nom) et sa taille avant d'écrire quoi que ce soit. **Recharger l'interface** sert après une mise à jour, si l'affichage semble ancien. Si l'interface et le firmware ne sont pas de la même version, le bouton de mise à jour GitHub le signale.
 
 ### Sauvegarde et restauration
 
@@ -99,7 +100,7 @@ Si un nouveau firmware ne démarre pas correctement (il doit tourner 60 s en 3 d
 
 **Sauvegarder** télécharge un fichier `.backup` : équipements, pièces, groupes, télécommandes liées, répéteurs, codes tournants, et réglages de la carte. **Les mots de passe Wi-Fi et MQTT n'y figurent pas.**
 
-**Restaurer le système** demande le fichier et ce qu'il faut restaurer :
+**Restaurer le système** demande le fichier et ce qu'il faut restaurer, puis confirme ce qui sera remplacé ; sur ordinateur, une sauvegarde de la configuration actuelle est d'abord téléchargée :
 
 | Option | Par défaut |
 |---|---|
@@ -110,7 +111,7 @@ Si un nouveau firmware ne démarre pas correctement (il doit tourner 60 s en 3 d
 | Restaurer paramètres MQTT | décochée |
 | Restaurer paramètres radio | décochée |
 
-La carte redémarre après une restauration. Les sauvegardes du projet d'origine et des forks 2.x sont acceptées ; les réglages radio d'une sauvegarde du projet d'origine (2.4.x) ou du fork cjkas ne sont pas repris : réglez à nouveau la radio sur la page Radio. Après une restauration, vérifiez les **répétitions de l'ordre** de vos équipements (voir [Volets et stores](fr-Volets#avancé)) : une ancienne sauvegarde peut ramener 0, et les volets ratent alors des ordres.
+La carte redémarre après une restauration. Les sauvegardes du projet d'origine et des forks 2.x sont acceptées ; les réglages radio d'une sauvegarde du projet d'origine (2.4.x) ou du fork cjkas ne sont pas repris : réglez à nouveau la radio sur la page Radio. Après une restauration, vérifiez les **répétitions de l'ordre** de vos équipements (voir [Équipements](fr-Volets#avancé)) : une ancienne sauvegarde peut ramener 0, et les volets ratent alors des ordres.
 
 ## Préférences
 

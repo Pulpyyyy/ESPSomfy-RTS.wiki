@@ -17,7 +17,7 @@ The **Device** section holds the board's own settings: **Network**, **Radio**, *
 - **Enable roaming**: when several access points share the same name, the board moves to one that is at least 15 dB stronger (checked every 30 s, at most one move every 10 min).
 - **Ethernet**: for wired boards. Pick the **board type** (WT32-ETH01, EST-PoE-32, ESP32-EVB, ESP32-POE, T-Internet POE, wESP32) or set the PHY by hand. **Wi-Fi fallback** keeps Wi-Fi as a backup when the cable is down. Saving in Ethernet mode asks you to confirm: wrong Ethernet settings can make the board unreachable.
 
-Changing the connection type, the Ethernet settings, or the Wi-Fi network restarts the board. Afterwards it answers at `http://espsomfyrts.local` (or your hostname) or at the address given by your router.
+Changing the connection type, the Ethernet settings, or the Wi-Fi network restarts the board: the interface says so before saving, and reminds you that if it fails the board opens its ESPSomfyRTS network (192.168.4.1). Afterwards it answers at `http://espsomfyrts.local` (or your hostname) or at the address given by your router.
 
 ### IP address
 
@@ -43,7 +43,8 @@ It opens on first start, when no Wi-Fi network is set, when the Ethernet cable i
 - **Protocol** and **Bit**: the defaults for new devices (RTS, 56 bits).
 - **GPIO Assignment**: pick your board and its pins are set for you. The list depends on the chip (ESP32, S2, S3, C3). For any other wiring, choose **Set manually (advanced user)**, enter the six pins and confirm that you understand the risk (wrong pins can make the board crash at start).
 - **Base Frequency** (433.42 MHz for Somfy RTS), **RX Bandwidth**, **Frequency Deviation**, **TX Power** (up to 12 dBm, 10 by default). Saved settings apply at once, without restart.
-- **Scan** looks for the frequency of a remote: start it, then press a button of the remote repeatedly. The graph shows the signal live; at the end, **Set Frequency** copies the result into the slider (save to keep it).
+- At the bottom, **Frames received** counts the frames heard and **Last signal** gives the strength of the last one.
+- **Find the frequency** looks for the frequency of a remote: start it, then press a button of the remote repeatedly. The graph shows the signal live; at the end, **Set Frequency** copies the result into the slider (save to keep it).
 
 | Board | SCK | CSN | MOSI | MISO | TX (GDO0) | RX (GDO2) |
 |---|---|---|---|---|---|---|
@@ -91,7 +92,7 @@ If a new firmware fails to start properly (it must run for 60 s within 3 starts)
 
 ### Manual update
 
-**Firmware Update** and **LittleFS Update** send files downloaded from the [releases page](https://github.com/Pulpyyyy/ESPSomfy-RTS/releases): `SomfyController.ino.<board>.bin` for the firmware, `SomfyController.littlefs.bin` for the interface. The board checks the content of the file (not its name) and its size before writing anything. **Clear cache** reloads the interface after an update.
+**Firmware Update** and **Interface update (LittleFS)** send files downloaded from the [releases page](https://github.com/Pulpyyyy/ESPSomfy-RTS/releases): `SomfyController.ino.<board>.bin` for the firmware, `SomfyController.littlefs.bin` for the interface. The board checks the content of the file (not its name) and its size before writing anything. **Reload the interface** helps after an update, if the display looks old. If the interface and the firmware are not the same version, the GitHub update button says so.
 
 ### Backup and restore
 
@@ -110,7 +111,7 @@ If a new firmware fails to start properly (it must run for 60 s within 3 starts)
 | Restore MQTT settings | unticked |
 | Restore radio settings | unticked |
 
-The board restarts after a restore. Backups from the original project and from 2.x forks are accepted; the radio settings of a backup from the original project (2.4.x) or from the cjkas fork are not carried over: set the radio up again on the Radio page. After a restore, check the **command repeats** of your devices (see [Shades](Shades#advanced)): an old backup may bring back 0, which makes shades miss orders.
+The board restarts after a restore. Backups from the original project and from 2.x forks are accepted; the radio settings of a backup from the original project (2.4.x) or from the cjkas fork are not carried over: set the radio up again on the Radio page. After a restore, check the **command repeats** of your devices (see [Devices](Shades#advanced)): an old backup may bring back 0, which makes shades miss orders.
 
 ## Preferences
 

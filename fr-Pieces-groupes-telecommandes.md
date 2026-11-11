@@ -54,7 +54,7 @@ Une touche maintenue se répète jusqu'au relâchement ; la durée s'affiche sur
 - **Pas à pas** : pas vers le haut ou vers le bas, 1 à 127 pas par appui (équipements 80 bits).
 - **Autres touches** : Stop, Favori ou Bascule quand l'équipement les a.
 - **Soleil et vent** : automatisme soleil activé ou désactivé, et trame du capteur Soleil-Vent.
-- **Appairage** : ce que fait PROG, avec un lien vers l'assistant d'appairage de l'équipement.
+- **Appairage** : un maintien d'environ 3 s sur PROG met le moteur en programmation pendant 2 minutes, dont il sort seul. N'appuyez pas de nouveau sur PROG entre-temps : un appui bref retirerait cette télécommande du moteur. Un lien ouvre l'assistant d'appairage de l'équipement.
 - **Réglages du moteur** : les combinaisons de touches, avec un avertissement. Sur un groupe, elles modifient tous les membres à la fois.
 
 Chaque touche envoie une vraie commande radio. Servez-vous-en pour des essais et pour les fonctions du moteur qui n'ont pas de bouton ailleurs.

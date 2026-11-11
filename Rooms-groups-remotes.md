@@ -54,7 +54,7 @@ Holding a key repeats it until you release it; the key shows how long it was hel
 - **Steps**: Step Up and Step Down, 1 to 127 steps per press (80-bit devices).
 - **Other keys**: Stop, Favorite or Toggle when the device has them.
 - **Sun and wind**: sun automation on or off, and a frame of the Sun-Wind sensor.
-- **Pairing**: what PROG does, with a link to the pairing wizard of the device.
+- **Pairing**: a hold of about 3 s on PROG puts the motor in programming mode for 2 minutes, which it leaves on its own. Do not press PROG again meanwhile: a short press would remove this remote from the motor. A link opens the pairing wizard of the device.
 - **Motor settings**: the key combinations, with a warning. On a group they change every member at once.
 
 Every key sends a real radio command. Use it for tests and for motor functions that have no button elsewhere.

@@ -12,6 +12,8 @@
 
 [ESPSomfy-RTS Enhanced](https://github.com/Pulpyyyy/ESPSomfy-RTS-enhanced) is the integration made for this firmware. Install it from HACS (the **Open in HACS** button on the page does it in one click, **Installation guide** shows the steps). It finds the board on its own and connects with your security code.
 
+With this firmware (4.3.0 or later), Companion 4.5.0 makes each remote a device, with one trigger per button and short or long presses of up, down and My. A Somfy remote that drives nothing on the board can be added from the integration page (**Add remote**) and used as a scene switch. Commands sent by Home Assistant are reported as such, the favorite position has its button and setting, and a repair warns about a restart after a crash or about shades shown twice by the MQTT discovery.
+
 Home Assistant finds the board on its own: the board announces itself over UPnP (SSDP, as `urn:schemas-pulpyyyy-org:device:Somfy:1`, which can be turned off in **Device › Preferences › Discovery and updates**) and over mDNS (the `_espsomfy_rts._tcp` service). Neither crosses routers: if Home Assistant sits on another network segment (VLAN), add the board by its IP address.
 
 ### The official integration
@@ -91,9 +93,10 @@ On port 80, the board also refuses requests coming from another site: send an `O
 | `/setPositions` | correct the stored position, no radio |
 | `/setSensor` | send a sun or wind frame |
 | `GET /backup?attach=1` | download a backup |
+| `GET /discovery` (port 8081) | identity and version, time since start (`uptime`), reason of the last restart (`resetReason`), MQTT discovery on (`mqttDisco`) |
 
 Commands accept GET, PUT or POST, with query parameters or a JSON body.
 
 ## WebSocket
 
-Port **8080** pushes live events in the form `42[<event>,<json>]`: `shadeState`, `shadeCommand`, `groupState`, `roomState`, the added and removed events of each, `fwStatus`, `updateProgress`, `memStatus`, `wifiStrength`, `ethernet`, `frequencyScan`. Raw radio frames (`remoteFrame`) are only sent after joining room 0 (`join:0:<apiKey>` when security is on).
+Port **8080** pushes live events in the form `42[<event>,<json>]`: `shadeState`, `shadeCommand`, `groupState`, `roomState`, the added and removed events of each, `fwStatus`, `updateProgress`, `memStatus`, `wifiStrength`, `ethernet`, `frequencyScan`. Raw radio frames (`remoteFrame`) are only sent after joining room 0 (`join:0:<apiKey>` when security is on). The button presses of every remote heard (`remoteHeard`: address, command, `phase` press or release, duration, signal strength, no rolling code) are sent after joining room 1 (`join:1:<apiKey>`).

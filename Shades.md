@@ -65,7 +65,7 @@ The **Up / My / Down / Toggle** buttons on this tab send real commands, to test 
 ### Sensors and outputs
 
 - **Sun sensor**: for devices driven by a Somfy sun or wind sensor. Adds the sun flag button and the sun and wind badges.
-- **Light sensor**: garage doors only.
+- **Lighting**: a light driven over RTS (a garage light, a lighting receiver) has an address of its own: on a garage motor, its key is memorised separately, through the lighting memorisation step of the motor's manual. Add it as a device of its own, of type **Dry contact**: 1 button when a press toggles it, 2 buttons when it has separate on and off. It becomes a switch in Home Assistant.
 - **Low level trigger**: GPIO protocols only; inverts the active level of the outputs.
 
 ### Linked remotes

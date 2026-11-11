@@ -82,7 +82,7 @@ Saving asks for a confirmation: if you forget the code, the only way back is a [
 
 ### GitHub update
 
-**Github Update** shows whether a newer version exists and installs it straight from GitHub. The list shows the last releases and opens on the one the board offers; pre-releases come last, with a warning. On a computer, a backup is downloaded automatically before the update starts.
+**Github Update** shows whether a newer version exists ("Not checked yet" until the board has looked). A tap opens the update dialog, which checks GitHub again. **Version to install** opens on the version offered; choosing the installed version **reinstalls** it, choosing an older one shows **Go back to …** with a warning, and pre-releases are marked beta. Your shades, rooms, groups, remotes and settings are kept. On a computer, a backup is downloaded automatically before the update starts.
 
 The board installs at boot: it restarts, downloads and installs the firmware then the interface files with everything else stopped, then restarts on the new version. Its interface cannot be reached for 1 to 3 minutes; the update window follows the steps and reloads the page at the end. If the installation fails three times in a row, the board comes back on its current version and the window says so.
 
@@ -92,7 +92,9 @@ If a new firmware fails to start properly (it must run for 60 s within 3 starts)
 
 ### Manual update
 
-**Firmware Update** and **Interface update (LittleFS)** send files downloaded from the [releases page](https://github.com/Pulpyyyy/ESPSomfy-RTS/releases): `SomfyController.ino.<board>.bin` for the firmware, `SomfyController.littlefs.bin` for the interface. The board checks the content of the file (not its name) and its size before writing anything. **Reload the interface** helps after an update, if the display looks old. If the interface and the firmware are not the same version, the GitHub update button says so.
+**Firmware Update** and **Interface update (LittleFS)** send files downloaded from the [releases page](https://github.com/Pulpyyyy/ESPSomfy-RTS/releases): `SomfyController.ino.<board>.bin` for the firmware, `SomfyController.littlefs.bin` for the interface. The board checks the content of the file (not its name) and its size before writing anything. **Reload the interface** helps after an update, if the display looks old.
+
+The **Interface update (LittleFS)** dialog also offers **Reinstall the interface from GitHub**: with no file, the board restarts, downloads the interface that goes with its firmware, then restarts. If the interface and the firmware are not the same version, the GitHub update button says so and points to this dialog.
 
 ### Backup and restore
 

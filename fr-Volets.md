@@ -65,7 +65,7 @@ Les boutons **Monter / My / Descendre / Bascule** de cet onglet envoient de vrai
 ### Capteurs et sorties
 
 - **Capteur solaire** : pour les équipements pilotés par un capteur soleil ou vent Somfy. Ajoute le bouton drapeau soleil et les pastilles soleil et vent.
-- **Capteur lumière** : portes de garage uniquement.
+- **Éclairage** : une lumière pilotée en RTS (éclairage de garage, récepteur d'éclairage) a sa propre adresse : sur un moteur de garage, sa touche se mémorise à part, depuis la mémorisation de l'éclairage de la notice du moteur. Ajoutez-la comme son propre équipement, de type **Contact sec** : 1 bouton quand un appui la bascule, 2 boutons quand elle a marche et arrêt séparés. Elle devient un interrupteur dans Home Assistant.
 - **Déclenchement niveau bas** : protocoles GPIO uniquement ; inverse le niveau actif des sorties.
 
 ### Télécommandes liées

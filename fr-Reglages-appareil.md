@@ -82,7 +82,7 @@ L'enregistrement demande une confirmation : si vous oubliez le code, le seul ret
 
 ### Mise à jour GitHub
 
-**Github mise à jour** indique si une version plus récente existe et l'installe directement depuis GitHub. La liste montre les dernières versions et s'ouvre sur celle que la carte propose ; les pré-versions viennent en dernier, avec un avertissement. Sur un ordinateur, une sauvegarde est téléchargée automatiquement avant le début de la mise à jour.
+**Github mise à jour** indique si une version plus récente existe (« Pas encore vérifié » tant que la carte n'a pas regardé). Un appui ouvre la fenêtre de mise à jour, qui vérifie à nouveau sur GitHub. **Version à installer** s'ouvre sur la version proposée ; choisir la version installée la **réinstalle**, choisir une version plus ancienne affiche **Revenir à …** avec un avertissement, et les pré-versions sont marquées « bêta ». Vos volets, pièces, groupes, télécommandes et réglages sont conservés. Sur un ordinateur, une sauvegarde est téléchargée automatiquement avant le début de la mise à jour.
 
 La carte installe au démarrage : elle redémarre, télécharge et installe le firmware puis les fichiers de l'interface en ayant tout arrêté, puis redémarre sur la nouvelle version. Son interface est injoignable pendant 1 à 3 minutes ; la fenêtre de mise à jour suit les étapes et recharge la page à la fin. Si l'installation échoue trois fois de suite, la carte revient sur sa version actuelle et la fenêtre le signale.
 
@@ -92,7 +92,9 @@ Si un nouveau firmware ne démarre pas correctement (il doit tourner 60 s en 3 d
 
 ### Mise à jour manuelle
 
-**Mise à jour du firmware** et **Mise à jour de l'interface (LittleFS)** envoient des fichiers téléchargés sur la [page des versions](https://github.com/Pulpyyyy/ESPSomfy-RTS/releases) : `SomfyController.ino.<carte>.bin` pour le firmware, `SomfyController.littlefs.bin` pour l'interface. La carte vérifie le contenu du fichier (pas son nom) et sa taille avant d'écrire quoi que ce soit. **Recharger l'interface** sert après une mise à jour, si l'affichage semble ancien. Si l'interface et le firmware ne sont pas de la même version, le bouton de mise à jour GitHub le signale.
+**Mise à jour du firmware** et **Mise à jour de l'interface (LittleFS)** envoient des fichiers téléchargés sur la [page des versions](https://github.com/Pulpyyyy/ESPSomfy-RTS/releases) : `SomfyController.ino.<carte>.bin` pour le firmware, `SomfyController.littlefs.bin` pour l'interface. La carte vérifie le contenu du fichier (pas son nom) et sa taille avant d'écrire quoi que ce soit. **Recharger l'interface** sert après une mise à jour, si l'affichage semble ancien.
+
+La fenêtre **Mise à jour de l'interface (LittleFS)** propose aussi **Réinstaller l'interface depuis GitHub** : sans fichier, la carte redémarre, télécharge l'interface qui correspond à son firmware, puis redémarre. Si l'interface et le firmware ne sont pas de la même version, le bouton de mise à jour GitHub le signale et renvoie vers cette fenêtre.
 
 ### Sauvegarde et restauration
 

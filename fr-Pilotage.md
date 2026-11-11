@@ -25,7 +25,7 @@ Le dessin reprend le type d'équipement, la partie fermée en gris ardoise : vol
 
 Sur le dessin :
 
-- en haut à gauche, **Auto soleil** (capteur solaire actif ou non) et **Lumière** quand l'équipement en a ; ils s'allument quand l'option est active ;
+- en haut à gauche, **Auto soleil** quand l'équipement a un capteur solaire ; il s'allume quand le mode soleil est actif ;
 - en haut à droite, l'**étoile** ouvre le panneau de position sur l'onglet My ;
 - en bas à droite, un store vénitien qui n'est pas complètement remonté porte une pastille avec le profil de ses lames et leur ouverture, par exemple « 60 % ».
 

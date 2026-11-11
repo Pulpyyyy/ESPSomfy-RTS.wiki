@@ -12,6 +12,8 @@
 
 [ESPSomfy-RTS Enhanced](https://github.com/Pulpyyyy/ESPSomfy-RTS-enhanced) est l'intégration faite pour ce firmware. Installez-la depuis HACS (le bouton **Ouvrir dans HACS** de la page le fait en un clic, **Guide d'installation** détaille les étapes). Elle trouve la carte toute seule et se connecte avec votre code de sécurité.
 
+Avec ce firmware (4.3.0 ou plus récent), Companion 4.5.0 fait de chaque télécommande un appareil, avec un déclencheur par bouton et l'appui court ou long sur Monter, Descendre et My. Une télécommande Somfy qui ne pilote rien sur la carte s'ajoute depuis la page de l'intégration (**Ajouter une télécommande**) et sert d'interrupteur de scène. Les ordres envoyés par Home Assistant sont signalés comme tels, la position favorite a son bouton et son réglage, et une réparation prévient d'un redémarrage après un plantage ou de volets affichés deux fois par la découverte MQTT.
+
 Home Assistant trouve la carte tout seul : la carte s'annonce en UPnP (SSDP, sous `urn:schemas-pulpyyyy-org:device:Somfy:1`, que l'on peut couper dans **Appareil › Préférences › Découverte et mises à jour**) et en mDNS (le service `_espsomfy_rts._tcp`). Aucune des deux ne traverse les routeurs : si Home Assistant est sur un autre segment de réseau (VLAN), ajoutez la carte par son adresse IP.
 
 ### L'intégration officielle
@@ -91,9 +93,10 @@ Sur le port 80, la carte refuse aussi les requêtes venant d'un autre site : env
 | `/setPositions` | corriger la position enregistrée, sans radio |
 | `/setSensor` | envoyer une trame soleil ou vent |
 | `GET /backup?attach=1` | télécharger une sauvegarde |
+| `GET /discovery` (port 8081) | identité et version, durée depuis le démarrage (`uptime`), cause du dernier redémarrage (`resetReason`), découverte MQTT active (`mqttDisco`) |
 
 Les commandes acceptent GET, PUT ou POST, avec des paramètres d'URL ou un corps JSON.
 
 ## WebSocket
 
-Le port **8080** pousse les événements en direct sous la forme `42[<événement>,<json>]` : `shadeState`, `shadeCommand`, `groupState`, `roomState`, les ajouts et suppressions de chacun, `fwStatus`, `updateProgress`, `memStatus`, `wifiStrength`, `ethernet`, `frequencyScan`. Les trames radio brutes (`remoteFrame`) ne sont envoyées qu'après avoir rejoint la salle 0 (`join:0:<apiKey>` quand la sécurité est active).
+Le port **8080** pousse les événements en direct sous la forme `42[<événement>,<json>]` : `shadeState`, `shadeCommand`, `groupState`, `roomState`, les ajouts et suppressions de chacun, `fwStatus`, `updateProgress`, `memStatus`, `wifiStrength`, `ethernet`, `frequencyScan`. Les trames radio brutes (`remoteFrame`) ne sont envoyées qu'après avoir rejoint la salle 0 (`join:0:<apiKey>` quand la sécurité est active). Les appuis de toutes les télécommandes entendues (`remoteHeard` : adresse, commande, `phase` appui ou relâchement, durée, puissance du signal, sans code tournant) le sont après avoir rejoint la salle 1 (`join:1:<apiKey>`).

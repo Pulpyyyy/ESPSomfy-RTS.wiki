@@ -25,7 +25,7 @@ The drawing follows the kind of device, with the closed share in slate grey: rol
 
 On the drawing:
 
-- top left, **Sun auto** (sun sensor on or off) and **Light** when the device has them; they light up when the option is on;
+- top left, **Sun auto** when the device has a sun sensor; it lights up when the sun mode is on;
 - top right, the **star** opens the position panel on the My tab;
 - bottom right, a venetian blind that is not fully up carries a chip with the profile of its slats and how open they are, for example "60 %".
 

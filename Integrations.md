@@ -8,9 +8,9 @@
 
 ![The Home Assistant and MQTT page](images/en/integrations.png)
 
-### ESPSomfy-RTS Enhanced (recommended)
+### ESPSomfy-RTS Companion (recommended)
 
-[ESPSomfy-RTS Enhanced](https://github.com/Pulpyyyy/ESPSomfy-RTS-enhanced) is the integration made for this firmware. Install it from HACS (the **Open in HACS** button on the page does it in one click, **Installation guide** shows the steps). It finds the board on its own and connects with your security code.
+[ESPSomfy-RTS Companion](https://github.com/Pulpyyyy/ESPSomfy-RTS-companion) is the integration made for this firmware. Install it from HACS (the **Open in HACS** button on the page does it in one click, **Installation guide** shows the steps). It finds the board on its own and connects with your security code.
 
 With this firmware (4.3.0 or later), Companion 4.5.0 makes each remote a device, with one trigger per button and short or long presses of up, down and My. A Somfy remote that drives nothing on the board can be added from the integration page (**Add remote**) and used as a scene switch. Commands sent by Home Assistant are reported as such, the favorite position has its button and setting, and a repair warns about a restart after a crash or about shades shown twice by the MQTT discovery.
 
@@ -18,7 +18,7 @@ Home Assistant finds the board on its own: the board announces itself over UPnP 
 
 ### The official integration
 
-The original ESPSomfy-RTS-HA integration also finds the board and works with it; Enhanced is the one made for this firmware.
+The original ESPSomfy-RTS-HA integration also finds the board and works with it; Companion is the one made for this firmware.
 
 ### Over MQTT
 

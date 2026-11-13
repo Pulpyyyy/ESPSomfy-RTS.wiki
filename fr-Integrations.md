@@ -8,9 +8,9 @@
 
 ![La page Home Assistant et MQTT](images/fr/integrations.png)
 
-### ESPSomfy-RTS Enhanced (recommandée)
+### ESPSomfy-RTS Companion (recommandée)
 
-[ESPSomfy-RTS Enhanced](https://github.com/Pulpyyyy/ESPSomfy-RTS-enhanced) est l'intégration faite pour ce firmware. Installez-la depuis HACS (le bouton **Ouvrir dans HACS** de la page le fait en un clic, **Guide d'installation** détaille les étapes). Elle trouve la carte toute seule et se connecte avec votre code de sécurité.
+[ESPSomfy-RTS Companion](https://github.com/Pulpyyyy/ESPSomfy-RTS-companion) est l'intégration faite pour ce firmware. Installez-la depuis HACS (le bouton **Ouvrir dans HACS** de la page le fait en un clic, **Guide d'installation** détaille les étapes). Elle trouve la carte toute seule et se connecte avec votre code de sécurité.
 
 Avec ce firmware (4.3.0 ou plus récent), Companion 4.5.0 fait de chaque télécommande un appareil, avec un déclencheur par bouton et l'appui court ou long sur Monter, Descendre et My. Une télécommande Somfy qui ne pilote rien sur la carte s'ajoute depuis la page de l'intégration (**Ajouter une télécommande**) et sert d'interrupteur de scène. Les ordres envoyés par Home Assistant sont signalés comme tels, la position favorite a son bouton et son réglage, et une réparation prévient d'un redémarrage après un plantage ou de volets affichés deux fois par la découverte MQTT.
 
@@ -18,7 +18,7 @@ Home Assistant trouve la carte tout seul : la carte s'annonce en UPnP (SSDP, sou
 
 ### L'intégration officielle
 
-L'intégration d'origine ESPSomfy-RTS-HA trouve aussi la carte et fonctionne avec elle ; Enhanced est celle faite pour ce firmware.
+L'intégration d'origine ESPSomfy-RTS-HA trouve aussi la carte et fonctionne avec elle ; Companion est celle faite pour ce firmware.
 
 ### Par MQTT
 

@@ -27,6 +27,7 @@ On the drawing:
 
 - top left, **Sun auto** when the device has a sun sensor; it lights up when the sun mode is on;
 - top right, the **star** opens the position panel on the My tab;
+- bottom left, the **Sun** badge (orange), and bottom right the **Wind** badge (red, blinking), when the device has a sun sensor (the wind also on an awning). They follow the last sun and wind frame received; the virtual remote can send one (**Sun and wind**). On a small tile only the icons remain;
 - bottom right, a venetian blind that is not fully up carries a chip with the profile of its slats and how open they are, for example "60 %".
 
 The buttons:

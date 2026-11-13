@@ -27,6 +27,7 @@ Sur le dessin :
 
 - en haut à gauche, **Auto soleil** quand l'équipement a un capteur solaire ; il s'allume quand le mode soleil est actif ;
 - en haut à droite, l'**étoile** ouvre le panneau de position sur l'onglet My ;
+- en bas à gauche, la pastille **Soleil** (orange), et en bas à droite la pastille **Vent** (rouge, clignotante), quand l'équipement a un capteur solaire (le vent aussi sur un store banne). Elles reprennent la dernière trame Soleil-Vent reçue ; la télécommande virtuelle peut en envoyer une (**Soleil et vent**). Sur une petite tuile, seules les icônes restent ;
 - en bas à droite, un store vénitien qui n'est pas complètement remonté porte une pastille avec le profil de ses lames et leur ouverture, par exemple « 60 % ».
 
 Les boutons :
